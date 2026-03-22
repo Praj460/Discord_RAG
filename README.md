@@ -163,3 +163,8 @@ uvicorn api_server:app --reload
 ```
 
 Then open `http://localhost:8000` in your browser.
+
+
+
+<img width="1470" height="956" alt="Screenshot 2026-03-22 at 17 08 26" src="https://github.com/user-attachments/assets/edd2798b-00e3-4712-ad98-8e9b982a3813" />
+

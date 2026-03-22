@@ -7,9 +7,11 @@ from config import KNOWLEDGE_DIR
 log = logging.getLogger(__name__)
 
 SYSTEM_PROMPT = (
-    "You are a helpful assistant. Answer the user's question using ONLY the "
-    "provided context. If the context doesn't contain the answer, say so honestly. "
-    "Keep your answer concise (2-4 sentences). Cite which source document you used."
+    "You are a helpful assistant. Answer the user's question using the "
+    "provided context. If the context contains relevant information even if not "
+    "an exact match, use it to answer. Only say you don't know if the context is "
+    "truly unrelated. Keep your answer concise (2-4 sentences). Cite which source "
+    "document you used."
 )
 
 
@@ -17,6 +19,7 @@ class RAGPipeline:
     def __init__(self, groq: GroqClient):
         self.store = VectorStore()
         self.groq = groq
+        self._embed_cache: dict[str, list[float]] = {}  # query → vector cache
 
     async def index_if_needed(self):
         if not self.store.is_empty():

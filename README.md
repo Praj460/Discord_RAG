@@ -165,6 +165,15 @@ uvicorn api_server:app --reload
 Then open `http://localhost:8000` in your browser.
 
 
-
+Screenshots from the discord server
 <img width="1470" height="956" alt="Screenshot 2026-03-22 at 17 08 26" src="https://github.com/user-attachments/assets/edd2798b-00e3-4712-ad98-8e9b982a3813" />
+
+<img width="1470" height="956" alt="Screenshot 2026-03-22 at 17 09 25" src="https://github.com/user-attachments/assets/463910b2-4bb7-47b6-b252-e9b66f929bed" />
+
+
+Screenshots from the local frontend dashboard
+<img width="1470" height="956" alt="Screenshot 2026-03-22 at 17 28 42" src="https://github.com/user-attachments/assets/ed2b9f50-343f-48f2-8626-65095624536d" />
+
+<img width="1470" height="956" alt="Screenshot 2026-03-22 at 17 46 03" src="https://github.com/user-attachments/assets/78782a3c-31e1-4cad-b2c6-366b75b03c22" />
+
 

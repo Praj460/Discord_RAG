@@ -1,4 +1,4 @@
-# Hybrid Discord Bot
+# Avivo_Bot
 
 A lightweight GenAI bot that answers questions from a knowledge base (RAG) and describes uploaded images (Vision), accessible via Discord slash commands.
 

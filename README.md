@@ -172,8 +172,10 @@ Screenshots from the discord server
 
 
 Screenshots from the local frontend dashboard
-<img width="1470" height="956" alt="Screenshot 2026-03-22 at 17 28 42" src="https://github.com/user-attachments/assets/ed2b9f50-343f-48f2-8626-65095624536d" />
 
-<img width="1470" height="956" alt="Screenshot 2026-03-22 at 17 46 03" src="https://github.com/user-attachments/assets/78782a3c-31e1-4cad-b2c6-366b75b03c22" />
+<img width="1470" height="956" alt="Screenshot 2026-03-22 at 16 35 24" src="https://github.com/user-attachments/assets/2714c303-7a22-4baa-8777-62a513741aa0" />
+
+<img width="1470" height="956" alt="Screenshot 2026-03-22 at 16 35 11" src="https://github.com/user-attachments/assets/602809a4-d1d4-420d-a193-5280336c44ba" />
+
 
 

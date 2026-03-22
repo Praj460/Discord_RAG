@@ -85,7 +85,7 @@ Avivo_RAG/
 
 ```bash
 git clone <your-repo-url>
-cd Avivo_RAG
+cd Discord_RAG
 ```
 
 ### 2. Create and activate a virtual environment
